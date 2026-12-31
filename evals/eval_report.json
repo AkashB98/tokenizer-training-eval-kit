@@ -1,0 +1,95 @@
+{
+  "baselines": {
+    "char": {
+      "tokens_per_word_eval": 4.2943
+    },
+    "whitespace": {
+      "tokens_per_word_eval": 1.0,
+      "unseen_word_rate_control": 0.2857,
+      "unseen_word_rate_eval": 0.0,
+      "unseen_word_rate_morphology": 0.2857,
+      "vocab_size": 197
+    }
+  },
+  "bpe": {
+    "bpe_288": {
+      "byte_fallback_rate_control": 0.6566,
+      "byte_fallback_rate_eval": 0.6018,
+      "byte_fallback_rate_morphology": 0.645,
+      "merges_learned": 32,
+      "tokens_per_word_eval": 2.5743,
+      "unknown_token_rate": 0.0,
+      "vocab_size": 288
+    },
+    "bpe_384": {
+      "byte_fallback_rate_control": 0.4647,
+      "byte_fallback_rate_eval": 0.3112,
+      "byte_fallback_rate_morphology": 0.3708,
+      "merges_learned": 128,
+      "tokens_per_word_eval": 1.7043,
+      "unknown_token_rate": 0.0,
+      "vocab_size": 384
+    },
+    "bpe_512": {
+      "byte_fallback_rate_control": 0.4123,
+      "byte_fallback_rate_eval": 0.0828,
+      "byte_fallback_rate_morphology": 0.2198,
+      "merges_learned": 256,
+      "tokens_per_word_eval": 1.1342,
+      "unknown_token_rate": 0.0,
+      "vocab_size": 512
+    }
+  },
+  "checks": {
+    "bpe_beats_whitespace_on_morphology": true,
+    "bpe_compresses_better_than_char": true,
+    "byte_fallback_falls_with_vocab": true,
+    "compression_improves_with_vocab": true,
+    "control_is_harder_than_morphology_for_bpe512": true
+  },
+  "classifier_train_docs": 120,
+  "downstream_accuracy": {
+    "bpe_288": {
+      "control_no_help": 0.65,
+      "id": 0.775,
+      "morphology_help": 0.775
+    },
+    "bpe_384": {
+      "control_no_help": 0.5,
+      "id": 1.0,
+      "morphology_help": 1.0
+    },
+    "bpe_512": {
+      "control_no_help": 0.6,
+      "id": 0.975,
+      "morphology_help": 1.0
+    },
+    "char": {
+      "control_no_help": 0.55,
+      "id": 0.65,
+      "morphology_help": 0.575
+    },
+    "whitespace": {
+      "control_no_help": 0.45,
+      "id": 0.925,
+      "morphology_help": 0.35
+    }
+  },
+  "eval_sentences": 300,
+  "summary": {
+    "control_delta_bpe512_vs_whitespace": 0.15,
+    "headline_variant": "bpe_512",
+    "morphology_help_delta_bpe512_vs_whitespace": 0.65
+  },
+  "test_set_sizes": {
+    "control_no_help": 40,
+    "id": 40,
+    "morphology_help": 40
+  },
+  "train_sentences": 1200,
+  "vocab_sizes": [
+    288,
+    384,
+    512
+  ]
+}
