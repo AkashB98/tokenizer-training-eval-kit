@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tokenizer-training-eval-kit"
+version = "0.1.0"
+description = "Byte-level BPE tokenizer trained from scratch (stdlib only) with compression, byte-fallback and downstream-classification evals on synthetic data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools]
+packages = ["tokenizer_kit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
